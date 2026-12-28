@@ -1,0 +1,4 @@
+server_files/
+downloads/
+__pycache__/
+*.part
